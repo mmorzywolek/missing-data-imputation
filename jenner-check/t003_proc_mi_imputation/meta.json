@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_proc_mi_imputation",
+  "source_file": "code.sas",
+  "source_blob_sha": "59ee8f2c69cb89408bec0b3c2d3d36696bb97682",
+  "source_commit": "bdeb8dcca9e2f47e7e9923af1a639032398cfebf",
+  "notes": "PROC MI (nimpute=5, MCMC) + PROC MEANS on the imputed output, adapted from code.sas lines 220-239 (the repo's core imputation step). Mock housing data (12 rows, same 6-column shape as the repo's dataset) with induced missingness in Rooms/Floors/Bathrooms/Living_space replaces libname wyn.data. Added seed=12345 to PROC MI (absent in the original) so the bundle snapshot is reproducible across runs; the original script's own PROC MI call has no seed and is nondeterministic run to run."
+}

@@ -1,0 +1,33 @@
+
+                The MI Procedure - Multiple Imputation
+
+  Method                     MCMC
+  Number of Imputations      5
+
+                Missing Data Patterns
+
+
+  Number of observations with missing values: 6
+  Number of complete observations: 6
+
+             Missing Data Pattern
+
+  Variable     N Miss   Pct Miss
+  ---------  --------  ---------
+  Rooms             1       8.3%
+  Floors            2      16.7%
+  Bathrooms         1       8.3%
+  Living_space       2      16.7%
+
+                                                  The MEANS Procedure
+
+ Variable            N               Mean        Std Error          Lower 95%          Upper 95%
+                                                                       CL for Mean   CL for Mean
+ -----------------------------------------------------------------------------------------------
+ Price              60     247500.0000000     5873.5498270     235747.0539431     259252.9460569
+ Rooms              60          2.9999036        0.0920398          2.8157324          3.1840747
+ Floors             60          2.0000546        0.0920308          1.8159014          2.1842077
+ Bathrooms          60          1.2865425        0.0560877          1.1743112          1.3987738
+ Living_space       60         91.9676061        1.8157471         88.3343045         95.6009076
+ -----------------------------------------------------------------------------------------------
+

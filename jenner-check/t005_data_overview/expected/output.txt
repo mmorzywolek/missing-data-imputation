@@ -1,0 +1,102 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: dane_surowe
+Observations:  8
+Variables:     6
+
+Variables (in alphabetical order):
+
+  #  Variable      Type    Len  Format  Label
+---  ------------  ----  -----  ------  -----
+  1  bathrooms      Num      8          
+  2  condition     Char     20          
+  3  floors         Num      8          
+  4  living_space   Num      8          
+  5  price          Num      8          
+  6  rooms          Num      8          
+
+-------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+price                         7
+living_space                  7
+rooms                         3
+bathrooms                     2
+floors                        3
+condition                     3
+
+
+                                    Cumulative    Cumulative
+price     Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+180000            1     14.29            1        14.29
+195000            1     14.29            2        28.57
+250000            1     14.29            3        42.86
+260000            1     14.29            4        57.14
+275000            1     14.29            5        71.43
+310000            1     14.29            6        85.71
+330000            1     14.29            7       100.00
+
+                                          Cumulative    Cumulative
+living_space    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------
+80                      1     14.29            1        14.29
+85                      1     14.29            2        28.57
+90                      1     14.29            3        42.86
+95                      1     14.29            4        57.14
+100                     1     14.29            5        71.43
+110                     1     14.29            6        85.71
+120                     1     14.29            7       100.00
+
+                                   Cumulative    Cumulative
+rooms    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+2                2     25.00            2        25.00
+3                4     50.00            6        75.00
+4                2     25.00            8       100.00
+
+                                       Cumulative    Cumulative
+bathrooms    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+1                    5     71.43            5        71.43
+2                    2     28.57            7       100.00
+
+                                    Cumulative    Cumulative
+floors    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+1                 2     25.00            2        25.00
+2                 4     50.00            6        75.00
+3                 2     25.00            8       100.00
+
+                                        Cumulative    Cumulative
+condition     Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+basic                 3     37.50            3        37.50
+modernized            3     37.50            6        75.00
+refined               2     25.00            8       100.00
+                    The CORR Procedure
+          5 Variables:    price   living_space   rooms   bathrooms   floors
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+price                7  257142.85714  55216.02597  1800000.00000  180000.00000  330000.00000
+living_space         7      97.14286     14.09998      680.00000      80.00000     120.00000
+rooms                8       3.00000      0.75593       24.00000       2.00000       4.00000
+bathrooms            7       1.28571      0.48795        9.00000       1.00000       2.00000
+floors               8       2.00000      0.75593       16.00000       1.00000       3.00000
+price                7  257142.85714  55216.02597  1800000.00000  180000.00000  330000.00000
+   Pearson Correlation Coefficients
+          Prob > |r| under H0: Rho=0
+          Number of Observations
+               price  living_space     rooms  bathrooms    floors
+--------  --------  --------  --------  --------  --------
+price      1.00000   0.95335   0.97966   0.85178   0.97966
+              .       0.0032    0.0001    0.0313    0.0001
+                 7         6         7         6         7

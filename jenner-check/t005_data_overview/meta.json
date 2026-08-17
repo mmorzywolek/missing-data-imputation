@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_data_overview",
+  "source_file": "code.sas",
+  "source_blob_sha": "59ee8f2c69cb89408bec0b3c2d3d36696bb97682",
+  "source_commit": "bdeb8dcca9e2f47e7e9923af1a639032398cfebf",
+  "notes": "PROC CONTENTS + PROC FREQ NLEVELS + PROC CORR, adapted from code.sas lines 4-18 (the repo's exploratory-data-analysis preamble on the raw housing data). Mock housing data (8 rows, same 6-column shape, with a couple of induced missing values) replaces libname wyn.data."
+}

@@ -1,0 +1,74 @@
+               The Mixed Procedure               
+                Model Information                
+
+Data Set                  WORK.OUTLIERS_OUT_FINAL
+Dependent Variable                          Price
+Estimation Method                            REML
+Residual Variance Method                  Profile
+Fixed Effects SE Method               Model-Based
+
+           Class Level Information           
+
+Class        Levels  Values                  
+---------  --------  ------------------------
+Condition         3  basic modernized refined
+
+          Dimensions           
+
+Covariance Parameters         1
+Columns in X                  5
+
+         Number of Observations          
+
+Number of Observations Read            12
+Number of Observations Used            12
+Number of Observations Not Used         0
+
+                                               Convergence criteria met.
+
+
+Covariance Parameter Estimates
+
+Cov Parm        Estimate
+--------  --------------
+Residual  360702499.8726
+
+           Type 3 Tests of Fixed Effects            
+
+Effect          Num DF    Den DF   F Value    Pr > F
+------------  --------  --------  --------  --------
+Rooms                1       8.0      0.44    0.5279
+Living_space         1       8.0      1.49    0.2572
+Floors               1       8.0      0.01    0.9197
+Bathrooms            1       8.0      1.43    0.2659
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood     265.6317
+AIC (Smaller is Better)   273.6317
+AICC (Smaller is Better)  274.2984
+BIC (Smaller is Better)   275.5713
+
+                      Solution for Fixed Effects                      
+
+Effect          Estimate  Standard Error        DF   t Value  Pr > |t|
+------------  ----------  --------------  --------  --------  --------
+Intercept     20482.9010      41525.6515         .      0.49    0.6351
+Rooms         18823.7093      28525.5049         .      0.66    0.5279
+Living_space   1516.2326       1242.6638         .      1.22    0.2572
+Floors        -1659.1917      15951.6170         .     -0.10    0.9197
+Bathrooms     24925.3351      20838.7824         .      1.20    0.2659
+                                                  The MEANS Procedure
+
+ Variable            N               Mean         Std Error          Lower 95%          Upper 95%
+                                                                        CL for Mean   CL for Mean
+ ------------------------------------------------------------------------------------------------
+ Price              12     247500.0000000     13602.8628894     217560.3006458     277439.6993542
+ Rooms              12          3.0000000         0.2132007          2.5307484          3.4692516
+ Floors             12          2.0000000         0.2132007          1.5307484          2.4692516
+ Bathrooms          12          1.3333333         0.1421338          1.0204989          1.6461677
+ Living_space       12         92.7500000         4.1159796         83.6907900        101.8092100
+ ------------------------------------------------------------------------------------------------
+

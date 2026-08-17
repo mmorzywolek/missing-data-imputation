@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T07:10:12Z",
+  "_captured_run_id": "r_1f4eec971c4044f28321e7740828bbce",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA outliers_out_final",
+    "NOTE: PROC MIXED data=outliers_out_final",
+    "NOTE: ODS OUTPUT: SolutionF written to 'parms01'.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
