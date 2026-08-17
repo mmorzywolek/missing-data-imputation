@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_proc_mixed_model",
+  "source_file": "code.sas",
+  "source_blob_sha": "59ee8f2c69cb89408bec0b3c2d3d36696bb97682",
+  "source_commit": "bdeb8dcca9e2f47e7e9923af1a639032398cfebf",
+  "notes": "PROC MIXED regressing Price on Rooms/Living_space/Floors/Bathrooms with Condition as a CLASS effect, plus PROC MEANS, adapted from code.sas lines 229-239 (the repo's estimation step). Mock housing data (12 complete rows, same 6-column shape) replaces libname wyn.data; no missing values, since this step in the original runs after the repo's own outlier-removal and imputation steps."
+}

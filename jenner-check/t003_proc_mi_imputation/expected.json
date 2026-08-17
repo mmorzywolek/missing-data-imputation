@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T07:10:12Z",
+  "_captured_run_id": "r_d7a1e58c16444526908473ddf726e677",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA outliers_out_final",
+    "NOTE: PROC MI data=outliers_out_final",
+    "NOTE: Output dataset b02 created with 60 observations.",
+    "NOTE: PROC MI completed.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
